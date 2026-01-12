@@ -1,0 +1,2 @@
+from wordpredictor.src.regex_word_predictor import RegexWordPredictor
+from wordpredictor.src.fuzzy_word_predictor import FuzzyWordPredictor
